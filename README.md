@@ -28,22 +28,38 @@ A **Flutter implementation** of the **Orders Page** from the web application, re
 ## 📂 Project Structure
 
 lib/
+
 ├─ main.dart
+
 ├─ widgets/
+
 │ ├─ custom_appbar.dart
+
 │ ├─ searchAndFilterSection.dart
+
 │ ├─ market_data_item.dart
+
 │ ├─ market_data_grid.dart
+
 │ ├─ order_list.dart
+
 │ └─ pagination_controller.dart
-│
+
 ├─ordersPage.dart
 
 ---
+## 🚀 Getting Started
 
-## 🚀 Run Locally
+### 1️⃣ Prerequisites
+- [Flutter SDK](https://docs.flutter.dev/get-started/install) installed  
+- Android Studio / VS Code with Flutter/Dart plugins  
+- Emulator or physical device for testing  
 
+### 2️⃣ Run the App
 ```bash
+
+git clone https://github.com/Dynamic2611/Essentially-AI-Order-Frontend-.git
+
 flutter pub get
 flutter run
 
